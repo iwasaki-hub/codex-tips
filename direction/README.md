@@ -11,6 +11,7 @@ ChatGPTで企画・設計し、Codexで実装する個人開発向けの制作�
 | [DESIGN_BRIEF_TEMPLATE.md](DESIGN_BRIEF_TEMPLATE.md) | 目的・対象・制作範囲の定義 |
 | [DESIGN_HANDOFF_TEMPLATE.md](DESIGN_HANDOFF_TEMPLATE.md) | Codexへの実装仕様の引き継ぎ |
 | [AI_WORKFLOW_JA.md](AI_WORKFLOW_JA.md) | ChatGPT・Work・Codexの役割と15工程別Skills |
+| [WEB_DIRECTION_PROMPTS_JA.md](WEB_DIRECTION_PROMPTS_JA.md) | 総合依頼と用途別10種類のコピー用プロンプト |
 | [WEBSITE_LAUNCH_CHECKLIST.md](WEBSITE_LAUNCH_CHECKLIST.md) | 公開前後の品質確認 |
 
 ## 全体フロー

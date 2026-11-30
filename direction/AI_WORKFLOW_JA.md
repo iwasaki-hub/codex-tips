@@ -1,5 +1,7 @@
 # ChatGPT × Work × Codex — Web制作の役割とSkills
 
+関連: [Web制作プロンプト集](WEB_DIRECTION_PROMPTS_JA.md) — 総合依頼と用途別10種類、担当AI・推奨Skills・成果物・完了条件。
+
 Web制作15工程を進めるための推奨分担。製品の機能を厳密に分割するものではなく、利用可能な環境・権限・既存ルールに合わせて変更する。
 
 ## 役割

@@ -1,5 +1,7 @@
 # Skills 索引
 
+関連: [Web制作プロンプト集](../direction/WEB_DIRECTION_PROMPTS_JA.md) — 総合依頼と用途別10種類、担当AI・推奨Skills・成果物・完了条件。
+
 保存済みの作業手順と、Web制作時の選び方。
 
 | Skill | 用途 |

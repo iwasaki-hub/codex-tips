@@ -1,5 +1,7 @@
 # 海外のWebディレクション手法・実践Tips
 
+関連: [Web制作プロンプト集](WEB_DIRECTION_PROMPTS_JA.md) — 総合依頼と用途別10種類、担当AI・推奨Skills・成果物・完了条件。
+
 ## 参考フレームワーク
 
 - [Webflow: Web design process](https://webflow.com/blog/the-web-design-process-in-7-simple-steps): 目的、範囲、構造、コンテンツ、ビジュアル、検証、公開を考える制作手順。
