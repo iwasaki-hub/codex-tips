@@ -51,6 +51,19 @@ ReactでWebサイトやLPを開発する際の日本語用語集・参考サイ�
 | Parallax | 視差による奥行きの演出 |
 | Scroll-driven Animation | スクロールに連動する動き |
 
+## 主な視覚効果の用語（画像参考例）
+
+以下は視覚的なイメージを共有するための外部画像リンクです。画像自体は転載・保存せず、リンクのみ掲載しています。URLの有効性、原典、利用許諾、実際の描画技術は未確認です。リンク切れや閲覧制限が生じる可能性があります。実装例や技術の証明ではありません。
+
+| 用語 | 説明 | 画像参考例 |
+| --- | --- | --- |
+| Liquid Glass | 液体ガラス表現 | [Re-PLASTY: Luxury Face Regenerating & Recovery Night Cream](https://images.openai.com/static-rsc-4/yOws4rDHG0T_gdaiKnz3YhNnC5IEDpZHoKYEah9o5DlOTQEsfaoIm8Wsjk4KUUzRRAqj29HUdl-rvypXolENs-1qqXTgqe-Ta1Pi50ToMNpBOl9e6XqEjJ0-bG3lcASHj4fFiyCCUSvvbvF27T6rfNJr0BJoRlQh_EUaY9vU284?purpose=inline) |
+| Fluid Simulation | 液体シミュレーション | [3D render loop of floating golden silk curls](https://images.openai.com/static-rsc-4/93-odhHzBgFYD-elxK-o8f9vDCzcbUc2lx6NBKIUyyZnOVygueyHZbMt7yG7p1p6gpEEcl6OX_N8jQBm6dDRxIWIzazUvHq6bZyHS-ugX6ZnJIPMUYMtnI22Gs-u25-weAPUGVTWKIlDpZuOq_wEcMO2sYem9StBEULzwDCoa1oGwGkd9L175vgi9xrSGVKI?purpose=inline) |
+| Particle System | 光・粒子の演出 | [Digital gold particles wave and light abstract background](https://images.openai.com/static-rsc-4/yprpETrkjsI1GHmx4Pz428Fxc7NGk-oodCHy88eUJJBT5B3x9CSRk7LhnCqzmkbV7yjAVQH6AJuSAj4782BbZQD4ITz7DN1GuiDyhKgSwpeht61WxLVxzYRc9P6c5DstzErTCO0izqYJeCGkR9_6mm4io_JolDrQdUFPo-vKkgE?purpose=inline) |
+| 3D Product Showcase | 立体的な商品展示 | [Chanel No 5 CGI — Behance](https://images.openai.com/static-rsc-4/Fhfi68cvGVF6oyBLrAcU7tgRz_gVQZwrA1w87a2EsiK-6X1RBKE7RWclLSnjV9U4pHxKA2X4XNWLbtuEmuc6R0acGaZkJC0XC7h9QnRJLMfg7SjLbXNVot-2rglKn7I7z7hoAE1LXSC3ye-WzSI-RIqPsLa_btc0ejRTNtEJHrw?purpose=inline) |
+| Bloom | 光のにじみ | [Our universe might be a giant three-dimensional donut — Live Science](https://images.openai.com/static-rsc-4/BqTyG7cujhqpNjIgE1_O4NcRedzO29UYNX8iQm_Xqv_2Wu_xNqoUTSAmCwY_O0g7TC_a81zToqqmMNz_LxbD-OqrjO2RhLiaslh6IQbpJW6tg0C0xrJ5eFVywRIMrtXFzaMYOarWnBKdBCgtU4gGr2Uj1kjHDIRRNlMg7LqcIHc?purpose=inline) |
+| Refraction | 光の屈折表現 | [3D crystal glass sphere with refraction and holographic effect](https://images.openai.com/static-rsc-4/uLQx9KIifs5DPJujab8yFv6EMU-q5njx1RM6oUiZD07L88eSh3I8-uxfAswMUaMY8TsgwYSid5JkBBTzRZH0wxTlg3SqRySeQhVz9jy9_4AMPwHIq8JoFwe1oFBD8n05xT4jo3Fkxjn8t-LhOwFatKffs2Kj2c_lQISBUFhjXHTzlHPtbTwI54OO59XVPqrk?purpose=inline) |
+
 ## 参考サイト
 
 確認日: 2026-11-30。確認状態は取得できたページの範囲を示し、全デモの動作やライセンスの確認を意味しない。
