@@ -1,5 +1,7 @@
 # codex-tips
 
+関連: [Web制作プロンプト集](direction/WEB_DIRECTION_PROMPTS_JA.md) — 総合依頼と用途別10種類、担当AI・推奨Skills・成果物・完了条件。
+
 関連: [Webディレクション実践ガイド](direction/README.md) — 企画から情報設計、デザイン、実装、公開・改善までの制作フローとテンプレート。
 
 [ChatGPT・Work・Codexの役割とSkills](direction/AI_WORKFLOW_JA.md) / [Skills索引](skills/README.md)
