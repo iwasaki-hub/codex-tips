@@ -1,5 +1,7 @@
 # Figma 配色リファレンス
 
+関連: [Webディレクション実践ガイド](../direction/README.md) — 企画から情報設計、デザイン、実装、公開・改善までの制作フローとテンプレート。
+
 出典: [Figma公式 — 100のカラーパレット](https://www.figma.com/ja-jp/resource-library/color-combinations/)
 確認日: 2026-11-30（記事本文・目次を確認）
 
