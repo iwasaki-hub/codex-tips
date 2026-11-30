@@ -2,6 +2,8 @@
 
 関連: [Webディレクション実践ガイド](direction/README.md) — 企画から情報設計、デザイン、実装、公開・改善までの制作フローとテンプレート。
 
+[ChatGPT・Work・Codexの役割とSkills](direction/AI_WORKFLOW_JA.md) / [Skills索引](skills/README.md)
+
 海外のCodexユーザーが共有している実践Tipsと、OpenAI公式ガイドの知見を日本語で整理したメモ集です。
 
 **対象:** CodexでTypeScript / React / Expo / Supabaseなどのアプリを開発する人  
