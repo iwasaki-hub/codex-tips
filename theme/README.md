@@ -4,6 +4,10 @@ template-collection で使用している3テーマのカラーパレットで�
 出典: [client/src/theme.ts](https://github.com/iwasaki-hub/template-collection/blob/main/client/src/theme.ts)
 保存日: 2026-11-30
 
+## 参考パレット集
+
+- [Figma公式100種類の配色 — 分類・用途別索引](FIGMA_PALETTES_JA.md)
+
 ## 配色一覧
 
 | 用途 / トークン | Sunset Beach (`warm`) | Crystal Blue (`blue`) | Royal Gold (`gold`) |
