@@ -52,6 +52,6 @@
 
 既存の6ステップを維持しつつ、前に目的・調査・コンテンツ、後にプロトタイプ・QA・公開後改善を加える。
 
-ChatGPTは企画・比較・設計・Handoff、Codexは既存コード確認・実装・検証を担当し、人が採用・公開を判断する。
+ChatGPTは企画・比較・設計・Handoff、ChatGPT Workは調査・試作・資料制作・利用可能な環境での画面確認、Codexは既存コード確認・実装・検証を担当し、人が採用・公開を判断する。[15工程別の役割とSkills](AI_WORKFLOW_JA.md)を参照。
 
 関連: [目次](README.md) / [参考サイト](REFERENCE_SITES_JA.md) / [Brief](DESIGN_BRIEF_TEMPLATE.md) / [UI設計](../docs/UI_DESIGN_TIPS_JA.md) / [Handoff](DESIGN_HANDOFF_TEMPLATE.md)
