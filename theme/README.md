@@ -1,5 +1,7 @@
 # カラーパレット
 
+関連: [Webディレクション実践ガイド](../direction/README.md) — 企画から情報設計、デザイン、実装、公開・改善までの制作フローとテンプレート。
+
 template-collection で使用している3テーマのカラーパレットです。
 出典: [client/src/theme.ts](https://github.com/iwasaki-hub/template-collection/blob/main/client/src/theme.ts)
 保存日: 2026-11-30
