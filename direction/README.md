@@ -10,6 +10,7 @@ ChatGPTで企画・設計し、Codexで実装する個人開発向けの制作�
 | [REFERENCE_SITES_JA.md](REFERENCE_SITES_JA.md) | 工程別の海外参考サイト・検索語 |
 | [DESIGN_BRIEF_TEMPLATE.md](DESIGN_BRIEF_TEMPLATE.md) | 目的・対象・制作範囲の定義 |
 | [DESIGN_HANDOFF_TEMPLATE.md](DESIGN_HANDOFF_TEMPLATE.md) | Codexへの実装仕様の引き継ぎ |
+| [AI_WORKFLOW_JA.md](AI_WORKFLOW_JA.md) | ChatGPT・Work・Codexの役割と15工程別Skills |
 | [WEBSITE_LAUNCH_CHECKLIST.md](WEBSITE_LAUNCH_CHECKLIST.md) | 公開前後の品質確認 |
 
 ## 全体フロー
@@ -33,5 +34,6 @@ ChatGPTで企画・設計し、Codexで実装する個人開発向けの制作�
 - [Codex実践Tips](../docs/CODEX_TIPS_JA.md)
 - [セキュリティTips](../docs/SECURITY_TIPS_JA.md) / [アプリ脆弱性対策](../docs/APP_VULNERABILITY_TIPS_JA.md)
 - [既存プロンプト](../templates/PROMPTS.md)
+- [Skills索引](../skills/README.md)
 
 従来の6ステップは工程4・5・9・10・12〜13付近の設計・実装選択として活用する。URL単独起動条件は既存の3実践編のみで変更しない。資料の参照は対象アプリへの書き込み・公開を承認するものではない。
