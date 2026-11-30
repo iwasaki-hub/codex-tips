@@ -4,6 +4,8 @@ UIの名称を調べ、デザイン例を探し、Codexに具体的な実装指�
 
 関連資料: [UIデザイン設計Tips](../docs/UI_DESIGN_TIPS_JA.md) / [テーマ集](../theme/)
 
+- [Webサイトの種類・構成 用語集](WEBSITE_TYPES_JA.md) — サイトの目的別分類、ページ構成、Codexへの指示例
+
 ## 参考サイト
 
 | サイト | 用途 |
