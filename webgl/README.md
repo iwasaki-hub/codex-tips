@@ -1,5 +1,7 @@
 # WebGL・3D・視覚効果リファレンス
 
+関連: [Webディレクション実践ガイド](../direction/README.md) — 企画から情報設計、デザイン、実装、公開・改善までの制作フローとテンプレート。
+
 ReactでWebサイトやLPを開発する際の日本語用語集・参考サイト・Codex指示例。
 関連: [UIコンポーネント](../components/README.md) / [テーマ集](../theme/) / [UIデザインTips](../docs/UI_DESIGN_TIPS_JA.md)
 

@@ -1,5 +1,7 @@
 # Webサイトの種類・構成 用語集
 
+関連: [Webディレクション実践ガイド](../direction/README.md) — 企画から情報設計、デザイン、実装、公開・改善までの制作フローとテンプレート。
+
 Webサイトを企画するとき、目的に合うサイトの種類を選び、必要な画面・セクション・コンポーネントをCodexに指示するための資料です。
 
 参考候補: [fumufumuUI — UI・Webデザイン用語集【サイトの種類＆構成編】](https://fumufumuui.com/posts/ui-web-design-glossary-site-types-structure)
