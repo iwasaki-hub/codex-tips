@@ -1,5 +1,7 @@
 # Design Handoff — Codex実装指示テンプレート
 
+関連: [Web制作プロンプト集](WEB_DIRECTION_PROMPTS_JA.md) — 総合依頼と用途別10種類、担当AI・推奨Skills・成果物・完了条件。
+
 ## コピー用プロンプト
 
 > 対象: [リポジトリ・画面・既存ルート]
